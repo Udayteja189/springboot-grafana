@@ -50,3 +50,8 @@ These are the default credentials for a fresh Grafana instance. Change the passw
 ```powershell
 docker compose down
 ```
+Grafana Dashboard
+<img width="1905" height="968" alt="image" src="https://github.com/user-attachments/assets/52662c82-0f47-444e-9d3d-b0de7e6ced61" />
+Prometheus Dashboard
+<img width="1885" height="956" alt="image" src="https://github.com/user-attachments/assets/5ee11208-00ad-48b6-a814-1dcfbc97d51f" />
+
